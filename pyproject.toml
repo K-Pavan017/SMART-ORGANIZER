@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "smart-organizer"
+version = "1.0.1"
+description = "A smart file organizer that categorizes files, finds duplicates, and cleans up directories."
+authors = [{name = "Pavan"}]
+dependencies = ["typer"]
+requires-python = ">=3.8"
+readme = "README.md"
+
+[project.scripts]
+smart-organizer = "smart_organizer.cli:app"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["smart_organizer*"]
